@@ -64,7 +64,6 @@ def part2(filename: str) -> tuple[str,str]:
     key_indexes: dict[str:tuple[int,int]] = {}
     key_values: list[str] = ["1", "2", "3", "2026"]
     count: int = 0
-    check_wall = False
     check_node_neighbors: set[str] = set()
     for _ in range(len(filled_adj_matrix)):
         removal.append(current_node)
@@ -88,7 +87,6 @@ def part2(filename: str) -> tuple[str,str]:
                             adj.discard(node)
                 removal.clear()
                 count = 0
-                check_wall = True
 
             x, y = x + rotate[rotate_idx][0], y + rotate[rotate_idx][1]  
         else:
